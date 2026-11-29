@@ -1,0 +1,47 @@
+name: Policy monitor and publish
+on:
+  schedule:
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [candidates.json, update.py, monitor.py, test.js, 'docs/**', '.github/workflows/policy.yml']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: policy-publish
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 monitor.py
+      - run: python3 update.py candidates.json
+      - run: node test.js
+      - name: Save history
+        run: |
+          git config user.name 'policy-bot'
+          git config user.email 'policy-bot@users.noreply.github.com'
+          git add docs/policy.json monitor-state.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update policy data and monitor status'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
