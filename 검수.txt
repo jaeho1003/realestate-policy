@@ -1,0 +1,4 @@
+실행 완료: node test.js — 스키마, 누락, 시행일 경계, 중복, 연결 실패/성공 모의 시험 통과.
+실행 완료: python update.py candidates.json — 빈 승인 후보 처리, 버전 1 유지.
+실행 완료: Python 구문 컴파일.
+미실행: 실제 공식 사이트 HTTP 감시, GitHub Actions/Pages 배포, 티스토리 게시, PC·모바일 화면 검수. 공식 수치 원문 검증 및 전체 RD 계산기 연동 미완료.
