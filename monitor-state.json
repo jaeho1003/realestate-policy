@@ -16,8 +16,8 @@
   },
   "tax": {
     "url": "https://www.nts.go.kr/",
-    "sha256": "79dea327821a49d0696d01db4f52099fecb1f0a74c72fa817b87fe0504e09305",
-    "status": "unchanged"
+    "sha256": "5b869fd76402dbd82023953009e6408bb4ba33521b922f3e860f0045763c3dbe",
+    "status": "changed"
   },
   "finance": {
     "url": "https://www.fsc.go.kr/",
