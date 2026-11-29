@@ -1,0 +1,35 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>정책 데이터 연결</title><div id="policy-demo" style="max-width:880px;margin:auto;padding:16px;font:16px/1.7 sans-serif;color:#333"><h2>공통 정책 데이터 연결 시험</h2><label>정책 JSON HTTPS 주소 <input data-url style="width:100%;box-sizing:border-box" value="policy.json"></label><button type="button" data-load>데이터 불러오기</button><p data-status aria-live="polite"></p><label>정책 항목 <select data-key></select></label><label> 적용 범위 코드 <input data-scope placeholder="공고별 범위 코드"></label><label> 적용일 <input type="date" data-date></label><p data-result aria-live="polite"></p><small>검증된 값이 없으면 자동 적용하지 않습니다. 연결 실패 시 저장된 기준은 최신 여부를 보장하지 않습니다.</small></div><script>(function(g){'use strict';
+const valid=d=>d&&d.schema===1&&Number.isInteger(d.version)&&Array.isArray(d.rules)&&d.rules.every(r=>typeof r.key==='string'&&typeof r.scope==='string'&&typeof r.value==='number'&&Number.isFinite(r.value)&&r.value>=0&&r.status==='verified'&&/^\d{4}-\d{2}-\d{2}$/.test(r.effective_from)&&/^\d{4}-\d{2}-\d{2}$/.test(r.checked_on)&&/^https:\/\//.test(r.source)&&typeof r.unit==='string');
+function select(d,key,scope,date){if(!valid(d))return null;const a=d.rules.filter(r=>r.key===key&&r.scope===scope&&r.effective_from<=date&&(!r.effective_to||date<r.effective_to)).sort((a,b)=>b.effective_from.localeCompare(a.effective_from));return a.length&&!(a[1]&&a[1].effective_from===a[0].effective_from)?a[0]:null;}
+async function load(url,fallback){let cache;try{cache=JSON.parse(localStorage.getItem('policy:'+url));}catch{} const base=[cache,fallback].filter(valid).sort((a,b)=>b.version-a.version)[0];try{const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(8000)});if(!response.ok)throw Error('HTTP '+response.status);const d=await response.json();if(!valid(d)||(base&&d.version<base.version))throw Error('invalid or rollback');try{localStorage.setItem('policy:'+url,JSON.stringify(d));}catch{}return {data:d,state:'online'};}catch(e){return {data:base||null,state:base?'fallback':'unavailable',error:String(e)};}}
+g.PolicyDB={valid,select,load};})(globalThis);
+
+(()=>{const root=document.getElementById('policy-demo'),q=s=>root.querySelector(s),fallback={
+  "schema": 1,
+  "version": 1,
+  "published_at": null,
+  "sources": {
+    "housing": "https://www.myhome.go.kr/",
+    "lh": "https://apply.lh.or.kr/",
+    "law": "https://www.law.go.kr/",
+    "tax": "https://www.nts.go.kr/",
+    "finance": "https://www.fsc.go.kr/",
+    "land": "https://www.molit.go.kr/",
+    "localtax": "https://www.wetax.go.kr/"
+  },
+  "rules": [],
+  "catalog": {
+    "housing.income": "housing",
+    "housing.assets": "lh",
+    "housing.car": "lh",
+    "tax.acquisition": "localtax",
+    "tax.capital_gains": "tax",
+    "tax.holding": "tax",
+    "loan.dsr": "finance",
+    "loan.ltv": "finance",
+    "loan.stress_dsr": "finance",
+    "redevelopment.eligibility": "law",
+    "housing.subscription": "land"
+  },
+  "history": []
+};let data=fallback;const date=q('[data-date]');date.value=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'});for(const k of Object.keys(fallback.catalog)){const o=document.createElement('option');o.value=o.textContent=k;q('[data-key]').append(o)}function show(){const r=PolicyDB.select(data,q('[data-key]').value,q('[data-scope]').value,date.value);q('[data-result]').textContent=r?`${r.value.toLocaleString('ko-KR')} ${r.unit} | 시행 ${r.effective_from} | 확인 ${r.checked_on} | ${r.source}`:'검증 기준 없음 — 모집공고 직접 확인';}async function load(){const x=await PolicyDB.load(q('[data-url]').value,fallback);data=x.data;q('[data-status]').textContent=(x.state==='online'?'연결 성공':x.state==='fallback'?'연결 실패: 저장 기준 사용 (최신 여부 미확인)':'사용 불가')+' / 버전 '+(data?.version??'-');show()}root.addEventListener('input',show);q('[data-load]').addEventListener('click',load);load()})();</script></html>

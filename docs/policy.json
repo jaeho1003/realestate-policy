@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "version": 1,
+  "published_at": null,
+  "sources": {
+    "housing": "https://www.myhome.go.kr/",
+    "lh": "https://apply.lh.or.kr/",
+    "law": "https://www.law.go.kr/",
+    "tax": "https://www.nts.go.kr/",
+    "finance": "https://www.fsc.go.kr/",
+    "land": "https://www.molit.go.kr/",
+    "localtax": "https://www.wetax.go.kr/"
+  },
+  "rules": [],
+  "catalog": {
+    "housing.income": "housing",
+    "housing.assets": "lh",
+    "housing.car": "lh",
+    "tax.acquisition": "localtax",
+    "tax.capital_gains": "tax",
+    "tax.holding": "tax",
+    "loan.dsr": "finance",
+    "loan.ltv": "finance",
+    "loan.stress_dsr": "finance",
+    "redevelopment.eligibility": "law",
+    "housing.subscription": "land"
+  },
+  "history": []
+}
