@@ -7,22 +7,22 @@
   "lh": {
     "url": "https://apply.lh.or.kr/",
     "sha256": "54e347734436d1da318561e4737340e6525cc9ea3f48ee2a62a630ca042bd405",
-    "status": "baseline"
+    "status": "unchanged"
   },
   "law": {
     "url": "https://www.law.go.kr/",
     "sha256": "3faf51167bd3f95d18c86d05b2610159faac03ab5e398502621f1b03a34bfd8b",
-    "status": "baseline"
+    "status": "unchanged"
   },
   "tax": {
     "url": "https://www.nts.go.kr/",
     "sha256": "79dea327821a49d0696d01db4f52099fecb1f0a74c72fa817b87fe0504e09305",
-    "status": "baseline"
+    "status": "unchanged"
   },
   "finance": {
     "url": "https://www.fsc.go.kr/",
     "sha256": "45d5fded5a91504b3bc86186539a53235c0636ee3529f302bfe62cc6b99c59d8",
-    "status": "baseline"
+    "status": "unchanged"
   },
   "land": {
     "url": "https://www.molit.go.kr/",
@@ -32,6 +32,6 @@
   "localtax": {
     "url": "https://www.wetax.go.kr/",
     "sha256": "a26a25fb84c393b0c82ab3a03493b1230cf5367983cf94ee4d88d43760f01366",
-    "status": "baseline"
+    "status": "unchanged"
   }
 }
