@@ -16,13 +16,13 @@
   },
   "tax": {
     "url": "https://www.nts.go.kr/",
-    "sha256": "076807d6229a1137dffa25b0789ed36d58d4d9919420d93db93718a087f3eaaf",
+    "sha256": "274af817c9b1170519d1fd29607dc6e1d72474d498378e8204037ee14ec5ec9d",
     "status": "changed"
   },
   "finance": {
     "url": "https://www.fsc.go.kr/",
     "sha256": "bc36b70ff715d2bc77f96153d63fa993559658cf0e25e1aac1371dd8239f69ab",
-    "status": "changed"
+    "status": "unchanged"
   },
   "land": {
     "url": "https://www.molit.go.kr/",
