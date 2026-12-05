@@ -1,7 +1,6 @@
 {
   "checked_on": "2026-12-05",
   "changed": [
-    "tax",
     "rule:ab0d4e5fb0636c8f",
     "rule:11efabfa588808eb",
     "rule:779d12a11fe514d8",
@@ -9,6 +8,7 @@
     "rule:9a6ca096f9e54977",
     "rule:e66ac481adb97d7e",
     "research:45215c55f6f182af",
+    "research:d526b4217d73f775",
     "research:03307c1dfb8db72f",
     "research:73da7cda286b234d",
     "research:5512e82071a903fa",
@@ -1184,7 +1184,7 @@
       "url": "https://www.nts.go.kr/",
       "final_url": "https://www.nts.go.kr/",
       "sha256": "f8b6cb1ba2fdfbfc87a9c1c2f6062f00bb8be6d8f866d0bb07847ba8d1cff8bf",
-      "status": "changed",
+      "status": "unchanged",
       "attempts": 1
     },
     "finance": {
@@ -1210,35 +1210,35 @@
     "rule:ab0d4e5fb0636c8f": {
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
-      "sha256": "77b19bce4df11dcb9d903f455cccf5298b126bd4d137ca57441442618334e67c",
+      "sha256": "77c86c50292b2450c5bacf4d6f7fbecbed4454454e9fabd0b0400774792cab49",
       "status": "changed",
       "attempts": 1
     },
     "rule:11efabfa588808eb": {
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
-      "sha256": "fe0555875cfebe66d739f178c211519512e50849c5606fa89eb66a9d97174478",
+      "sha256": "cd3ae6296f6ab294a7ac326c04a4915e3472008d50fb3b92f0a54613bf60f83b",
       "status": "changed",
       "attempts": 1
     },
     "rule:779d12a11fe514d8": {
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
-      "sha256": "8ad6d0e6c11b5de8881c72eaad4af9957a16377d70ceb112dddedb1e7d26dd2e",
+      "sha256": "9af0b2b8e4d388eaf281967ed23f0a139fb6abc065c87612d1f4a77ece6a124d",
       "status": "changed",
       "attempts": 1
     },
     "rule:8e688382fad85b2f": {
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
-      "sha256": "4a5fb6605df8d7da93d299eb34b79ce7b03122317488d1e15a118b06fd8306b0",
+      "sha256": "23fa03bef4d455588659bf7a35f84fd24b60184f37567e678b53e0da12b3558c",
       "status": "changed",
       "attempts": 1
     },
     "rule:9a6ca096f9e54977": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
       "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
-      "sha256": "170fbac0d8bf4f48bbc283d3d61ca6a256017764426371375f936b15db2085bc",
+      "sha256": "85b938534c77740da39d3ccb1fd5591eef6ce9343d8a7817c1af8ee1da9c41bd",
       "status": "changed",
       "attempts": 1
     },
@@ -1252,7 +1252,7 @@
     "rule:e66ac481adb97d7e": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
       "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
-      "sha256": "830fcd23db44c4dda46c9b54a024effc3f495b1bcdc753f83618ff2c765a6899",
+      "sha256": "80015f5539cfc9488d7502849bf04ded5d073ccb3869e36d712857e04fba0d90",
       "status": "changed",
       "attempts": 1
     },
@@ -1266,42 +1266,42 @@
     "research:45215c55f6f182af": {
       "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
       "final_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
-      "sha256": "14b82f7b784ab59181136ef4238b11bee6e6e2d8ce96dd5aba9697680b6e3ba9",
+      "sha256": "143939713c8b49cd9cc70ee9e587ceccb982fadb93fc9597633bced77875dbce",
       "status": "changed",
       "attempts": 1
     },
     "research:d526b4217d73f775": {
       "url": "https://www.law.go.kr/법령/소득세법",
       "final_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95",
-      "sha256": "4223243df2762c7f6dce87548450bf5a8916a4cb7abd169607e911dfbde404d6",
-      "status": "baseline",
+      "sha256": "feb2b6289439115e7eded1c2efcbd2c2bb88f7d105489b7e9650bab6e2137b26",
+      "status": "changed",
       "attempts": 1
     },
     "research:03307c1dfb8db72f": {
       "url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
       "final_url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
-      "sha256": "e7fe85e7e81f89b17d17fde139345a689215e561c4894927d4ca17e5bb036a9c",
+      "sha256": "b16d9ffd842933787a0bb24ead942699928c6e90f766030ffed55dd1a5a09f2a",
       "status": "changed",
-      "attempts": 2
+      "attempts": 1
     },
     "research:73da7cda286b234d": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
       "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
-      "sha256": "8c9e6e1020a929921f871043fab5c10b1e7757bd5d5f698c5f53db24989781a0",
+      "sha256": "c24194c5fb9c8a085b51047ed29c95b99910181ce35f7345bc672ccc1232f355",
       "status": "changed",
       "attempts": 1
     },
     "research:5512e82071a903fa": {
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
       "final_url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
-      "sha256": "0493ff81ead9347086c78427b59e1f84a25e1db06bfd9292bbcde790f35e666a",
+      "sha256": "dc1a10837df9760bdb21fd48b6ff58f715eee0c62e6a8c8fede2787981222a8f",
       "status": "changed",
       "attempts": 1
     },
     "research:e533008d412047cc": {
       "url": "https://fsc.go.kr/po010102/86606",
       "final_url": "https://fsc.go.kr/po010102/86606",
-      "sha256": "47e570642e7b786c00bc8acae1c34cdf4e1ef5895f6f2e771abe877ae6523513",
+      "sha256": "5c9dcc19f37062aeb9a41b3e735ec5d28f82bf87a256000e0f231eac8f05deee",
       "status": "changed",
       "attempts": 1
     },
