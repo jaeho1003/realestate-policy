@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name 'policy-bot'
           git config user.email 'policy-bot@users.noreply.github.com'
-          git add docs/policy.json monitor-state.json
+          git add docs/policy.json monitor-state.json docs/policy-alerts.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update policy data and monitor status'
             git push origin HEAD:main
