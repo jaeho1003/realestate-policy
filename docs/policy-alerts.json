@@ -1,9 +1,17 @@
 {
   "checked_on": "2026-12-05",
-  "changed": [],
+  "changed": [
+    "rule:ab0d4e5fb0636c8f",
+    "rule:11efabfa588808eb",
+    "rule:779d12a11fe514d8",
+    "rule:8e688382fad85b2f",
+    "rule:9a6ca096f9e54977",
+    "rule:e66ac481adb97d7e"
+  ],
   "errors": [
     "housing",
-    "land"
+    "land",
+    "research:d526b4217d73f775"
   ],
   "expiring": [
     {
