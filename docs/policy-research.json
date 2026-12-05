@@ -1,0 +1,163 @@
+{
+  "version": "4.2",
+  "checked_on": "2026-12-05",
+  "rules": [
+    {
+      "key": "redevelopment.eligibility",
+      "scope": "general",
+      "source": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
+      "note": "소득세법 제88조: 일반 정비사업 관리처분계획인가 기준. 조합원 자격 별도 확인",
+      "edition": "2026-07-01"
+    },
+    {
+      "key": "reconstruction.eligibility",
+      "scope": "general",
+      "source": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
+      "note": "재건축 입주자 선정 지위 및 조합원 요건 확인",
+      "edition": "2026-07-01"
+    },
+    {
+      "key": "rights.member",
+      "scope": "income_tax",
+      "source": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
+      "note": "소규모 정비사업은 해당 사업시행계획인가 기준",
+      "edition": "2026-07-01"
+    },
+    {
+      "key": "rights.presale",
+      "scope": "income_tax",
+      "source": "https://www.law.go.kr/법령/소득세법",
+      "note": "제88조 제10호 및 취득일별 부칙 확인 필요"
+    },
+    {
+      "key": "tax.acquisition",
+      "scope": "demolition",
+      "source": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
+      "note": "2026-01-15 대법원 판결: 취득세 주택 판단은 관리처분인가만으로 결정하지 않음"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "member",
+      "source": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
+      "note": "제89조 입주권 비과세 요건 및 12억원 초과 부분 검토",
+      "edition": "2026-07-01"
+    },
+    {
+      "key": "tax.holding",
+      "scope": "general",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
+      "note": "종부세 시행령 2026-10-01 판본; 합산배제 및 특례별 확인",
+      "edition": "2026-10-01"
+    },
+    {
+      "key": "loan.dsr",
+      "scope": "general",
+      "source": "https://fsc.go.kr/po010102/86606",
+      "note": "2026 가계부채 관리방안; 차주별 한도 및 후속 규정 확인"
+    },
+    {
+      "key": "loan.ltv",
+      "scope": "general",
+      "source": "https://www.fsc.go.kr/",
+      "note": "지역·가격·주택수·계약일별 최신 기준 조사 필요"
+    },
+    {
+      "key": "loan.dti",
+      "scope": "general",
+      "source": "https://www.fsc.go.kr/",
+      "note": "지역 및 상품별 감독규정 확인 필요"
+    },
+    {
+      "key": "loan.stress_dsr",
+      "scope": "general",
+      "source": "https://better.fsc.go.kr/fsc_new/status/adminMap/PrvntcDetail.do?muNo=144&postNo=5349&stNo=11",
+      "note": "2026-06-18 행정지도 예고: 지방 비규제 주담대 2단계 연장 예정, 2026-12-31까지. 최종 시행문 및 2027 기준 미확인."
+    },
+    {
+      "key": "loan.dsr",
+      "scope": "bank",
+      "value": 40,
+      "unit": "%",
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
+      "note": "은행권 일반 기준; 예외 확인",
+      "announced_on": "2026-08-14",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.dsr",
+      "scope": "nonbank",
+      "value": 50,
+      "unit": "%",
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
+      "note": "2금융권 일반 기준; 예외 확인",
+      "announced_on": "2026-08-14",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.ltv",
+      "scope": "regulated",
+      "value": 40,
+      "unit": "%",
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
+      "note": "규제지역 일반 기준",
+      "announced_on": "2026-08-14",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.ltv",
+      "scope": "unregulated",
+      "value": 70,
+      "unit": "%",
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
+      "note": "비규제지역 일반 기준",
+      "announced_on": "2026-08-14",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.dsr.income",
+      "scope": "2027",
+      "value": 20,
+      "unit": "%",
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
+      "note": "소득 상승률 20% 초과 2년 평균, 30% 초과 3년 평균; 2027-01-01 시행 발표, 최종 규정 확인",
+      "announced_on": "2026-08-14",
+      "legal_effective_date": "2027-01-01"
+    },
+    {
+      "key": "loan.dsr.income_average",
+      "scope": "growth_over_20",
+      "value": 2,
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
+      "note": "30% 초과 구간 제외; 2026-08-14 발표, 시행규정 및 경과규정 확인 필요",
+      "effective_from": "2027-01-01",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.dsr.income_average",
+      "scope": "growth_over_30",
+      "value": 3,
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
+      "note": "최근 3개년 평균; 2026-08-14 발표, 시행규정 및 경과규정 확인 필요",
+      "effective_from": "2027-01-01",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.jeonse.guarantee",
+      "scope": "one_home_capital_regulated",
+      "value": 70,
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
+      "note": "보증비율 %; 2026-08-14 발표, 시행규정 및 경과규정 확인 필요",
+      "effective_from": "2027-01-01",
+      "legal_effective_date": null
+    },
+    {
+      "key": "loan.jeonse.guarantee",
+      "scope": "one_home_other",
+      "value": 80,
+      "source": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
+      "note": "보증비율 %; 2026-08-14 발표, 시행규정 및 경과규정 확인 필요",
+      "effective_from": "2027-01-01",
+      "legal_effective_date": null
+    }
+  ]
+}
