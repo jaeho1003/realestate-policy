@@ -20,6 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - run: python3 policy_v42.py
       - run: python3 monitor.py
       - run: python3 update.py candidates.json
@@ -32,8 +33,18 @@ jobs:
           git add docs/policy.json monitor-state.json docs/policy-alerts.json docs/policy-v42.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update policy data and monitor status'
+            # Never force-push or publish stale policy data after a concurrent edit.
+            git fetch origin main
+            if [ "$(git rev-parse HEAD^)" != "$(git rev-parse origin/main)" ]; then
+              echo '::error::main changed during processing; start a fresh workflow on main.'
+              exit 1
+            fi
             git push origin HEAD:main
           fi
+      - name: Check current branch before packaging
+        run: |
+          git fetch origin main
+          test "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)"
       - name: Record exact deployment hashes
         run: sha256sum docs/policy.json docs/policy-v42.json > deployment-sha256.txt
       - uses: actions/upload-artifact@v4
