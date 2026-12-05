@@ -12,12 +12,11 @@
   "law": {
     "url": "https://www.law.go.kr/",
     "sha256": "3faf51167bd3f95d18c86d05b2610159faac03ab5e398502621f1b03a34bfd8b",
-    "status": "error",
-    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    "status": "unchanged"
   },
   "tax": {
     "url": "https://www.nts.go.kr/",
-    "sha256": "d4611cb88f7cbeaea6a87d14ca3da2842422d862cb6e887a847e9e34b1c96f39",
+    "sha256": "f8b6cb1ba2fdfbfc87a9c1c2f6062f00bb8be6d8f866d0bb07847ba8d1cff8bf",
     "status": "changed"
   },
   "finance": {
