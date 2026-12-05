@@ -12,12 +12,13 @@
   "law": {
     "url": "https://www.law.go.kr/",
     "sha256": "3faf51167bd3f95d18c86d05b2610159faac03ab5e398502621f1b03a34bfd8b",
-    "status": "unchanged"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "tax": {
     "url": "https://www.nts.go.kr/",
-    "sha256": "f8b6cb1ba2fdfbfc87a9c1c2f6062f00bb8be6d8f866d0bb07847ba8d1cff8bf",
-    "status": "unchanged"
+    "sha256": "d4611cb88f7cbeaea6a87d14ca3da2842422d862cb6e887a847e9e34b1c96f39",
+    "status": "changed"
   },
   "finance": {
     "url": "https://www.fsc.go.kr/",
@@ -36,38 +37,41 @@
   },
   "rule:ab0d4e5fb0636c8f": {
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
-    "sha256": "3010447f096e96983c3e8f6d48e9ac541b8391f3709719cebecbfdeefe002502",
+    "sha256": "f14ee96b423458085638c7501d9e8dd6231cff8adcccbfebbfd01d36ddab4a97",
     "status": "changed"
   },
   "rule:11efabfa588808eb": {
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
-    "sha256": "9fa90d9233778e7926e96d907d2608003071c4163cd6a6d66487ac59ef8d8c07",
+    "sha256": "461b2b12e6ede5ad3028a1cf845ccbb3aaea6bed65346e63f3aef1a1b56d0c74",
     "status": "changed"
   },
   "rule:779d12a11fe514d8": {
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
-    "sha256": "cf19493c84655599bb1225aa088c7b738b8d5a645e9e414e2eab6d05631d95a5",
+    "sha256": "5090b9934779a35074eb5f152c7265f81236e2699e292458f9c3d52075001ff2",
     "status": "changed"
   },
   "rule:8e688382fad85b2f": {
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
-    "sha256": "673d7b597560f2b0db4f640e3a98c25af4578c063383596b48cc6bd8fbf69ca7",
+    "sha256": "3066c63584db0326552ecbc7b61bcdd364c0f633f9ba85c485229d2eeebfe50a",
     "status": "changed"
   },
   "rule:9a6ca096f9e54977": {
     "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
     "sha256": "524dc06208e2bfdc722489f6aeec8d0a70f0ede97065d427fce68cf925ded2c9",
-    "status": "changed"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "rule:a4c54403604da75a": {
     "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&efYd=20260701&lsiSeq=280405",
     "sha256": "4577037ebe497e7136df772eb3d82e4b02ddf902f4ebf593f2c8a11c320f8e51",
-    "status": "unchanged"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "rule:e66ac481adb97d7e": {
     "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
     "sha256": "19fb295d02713c96b9d16316134caad2272f65b3873341bec5ad4699efd37ecb",
-    "status": "changed"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "rule:d80a4fc7abc55122": {
     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2312",
@@ -77,7 +81,8 @@
   "research:45215c55f6f182af": {
     "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
     "sha256": "faf78c8878aa5b9f2d305f7b3b61fb79d2f978a899e4c52e5d49ae783819098a",
-    "status": "changed"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "research:d526b4217d73f775": {
     "url": "https://www.law.go.kr/법령/소득세법",
@@ -87,21 +92,24 @@
   "research:03307c1dfb8db72f": {
     "url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
     "sha256": "a48a80b7f6c162d2d57af5d7703461647e4d216be5337364e83ace308eac21b1",
-    "status": "changed"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "research:73da7cda286b234d": {
     "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
     "sha256": "65fbf53709966161a3ce4e970f2a9b351171d5f8c6e7c2e8f56ad4e3bb21d6db",
-    "status": "changed"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "research:5512e82071a903fa": {
     "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
     "sha256": "1eda11d31c715591c9d8eb021d0bc7bd3799638f77a71e4df447767b10786881",
-    "status": "changed"
+    "status": "error",
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   "research:e533008d412047cc": {
     "url": "https://fsc.go.kr/po010102/86606",
-    "sha256": "0fc457ef773d133bf2adaf0147902d1afb49e28dd67f31539486b0c9d59ac865",
+    "sha256": "f7f5cef4b406eaa309f4b5198163431e74aab320cd34451113e04faa67cf7e5a",
     "status": "changed"
   },
   "research:495444db30193822": {
@@ -116,12 +124,12 @@
   },
   "research:60984d83e8057437": {
     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
-    "sha256": "fa44566fb0cf87643e62314efc075c132ac2b88b4800d66d7c55952446cabce7",
+    "sha256": "d5bc994feb6258bbd8b6ef88ccb9972db3ff3f26b3cf19524c5b73c0374f8b5d",
     "status": "changed"
   },
   "research:caa26ab96c9f17e1": {
     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
-    "sha256": "67180fb13f7bdf5be4f56fed496ad6a11cbd47583232ab61b4e8ded5f71c20b4",
+    "sha256": "a9906f650fd4c4d7c2e44865958a89e9f09543d5b6dd9b98112f78acf669422d",
     "status": "changed"
   }
 }

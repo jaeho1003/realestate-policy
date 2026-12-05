@@ -1,24 +1,27 @@
 {
   "checked_on": "2026-12-05",
   "changed": [
+    "tax",
     "rule:ab0d4e5fb0636c8f",
     "rule:11efabfa588808eb",
     "rule:779d12a11fe514d8",
     "rule:8e688382fad85b2f",
-    "rule:9a6ca096f9e54977",
-    "rule:e66ac481adb97d7e",
-    "research:45215c55f6f182af",
-    "research:03307c1dfb8db72f",
-    "research:73da7cda286b234d",
-    "research:5512e82071a903fa",
     "research:e533008d412047cc",
     "research:60984d83e8057437",
     "research:caa26ab96c9f17e1"
   ],
   "errors": [
     "housing",
+    "law",
     "land",
-    "research:d526b4217d73f775"
+    "rule:9a6ca096f9e54977",
+    "rule:a4c54403604da75a",
+    "rule:e66ac481adb97d7e",
+    "research:45215c55f6f182af",
+    "research:d526b4217d73f775",
+    "research:03307c1dfb8db72f",
+    "research:73da7cda286b234d",
+    "research:5512e82071a903fa"
   ],
   "expiring": [
     {
