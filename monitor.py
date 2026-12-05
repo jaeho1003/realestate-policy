@@ -13,7 +13,14 @@ def check(item):
    if not b: raise ValueError('empty response')
   h=hashlib.sha256(b).hexdigest(); prev=old.get(k,{}).get('sha256'); return k,{'url':url,'sha256':h,'status':'baseline' if not prev else 'changed' if prev!=h else 'unchanged'}
  except Exception as e: return k,{**old.get(k,{}),'url':url,'status':'error','error':str(e)}
-with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: new=dict(ex.map(check,DB['sources'].items()))
+targets=dict(DB['sources'])
+for r in DB['rules']:
+ url=r['source']; targets['rule:'+hashlib.sha256(url.encode()).hexdigest()[:16]]=url
+with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: new=dict(ex.map(check,targets.items()))
 state.write_text(json.dumps(new,ensure_ascii=False,indent=2))
 for k,v in new.items(): print(k,v['status'],v.get('error',''))
 # HTML hash is only a change signal, never evidence of a legal change.
+
+today=datetime.date.today(); limit=(today+datetime.timedelta(days=45)).isoformat()
+report={'checked_on':today.isoformat(),'changed':[k for k,v in new.items() if v['status']=='changed'],'errors':[k for k,v in new.items() if v['status']=='error'],'expiring':[{'key':r['key'],'scope':r['scope'],'effective_to':r['effective_to']} for r in DB['rules'] if r.get('effective_to') and r['effective_to']<=limit]}
+(P/'docs'/'policy-alerts.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))

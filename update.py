@@ -12,6 +12,8 @@ for r in incoming:
  if r.get('effective_to'): assert datetime.date.fromisoformat(r['effective_to'])>datetime.date.fromisoformat(r['effective_from'])
  old=[x for x in db['rules'] if (x['key'],x['scope'],x['effective_from'])==(r['key'],r['scope'],r['effective_from'])]
  if old==[r]: continue
+ if r.get('calculation_mode')!='reference_only' and not r.get('legal_effective_date'): raise ValueError('legal effective date required for automatic use')
+ if old and any(x.get('calculation_mode')=='reference_only' for x in old) and r.get('calculation_mode')!='reference_only': raise ValueError('publish a new reviewed period instead of promoting historical reference')
  db['rules']=[x for x in db['rules'] if x not in old]+[r];db['history'].append({'date':today,'before':old,'after':r})
 for i,a in enumerate(db['rules']):
  for b in db['rules'][i+1:]:
