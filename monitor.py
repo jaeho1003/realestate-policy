@@ -16,6 +16,8 @@ def check(item):
 targets=dict(DB['sources'])
 for r in DB['rules']:
  url=r['source']; targets['rule:'+hashlib.sha256(url.encode()).hexdigest()[:16]]=url
+for r in json.loads((P/'docs/policy-research.json').read_text())['rules']:
+ url=r['source']; targets['research:'+hashlib.sha256(url.encode()).hexdigest()[:16]]=url
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex: new=dict(ex.map(check,targets.items()))
 state.write_text(json.dumps(new,ensure_ascii=False,indent=2))
 for k,v in new.items(): print(k,v['status'],v.get('error',''))
