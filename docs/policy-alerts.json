@@ -1,0 +1,1145 @@
+{
+  "checked_on": "2026-12-05",
+  "changed": [],
+  "errors": [
+    "housing",
+    "land"
+  ],
+  "expiring": [
+    {
+      "key": "housing.income",
+      "scope": "national70:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national70:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national70:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national70:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national50:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national50:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national50:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "national100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "national100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "national100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "happy100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "happy100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "happy100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "integrated150:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "integrated150:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "integrated150:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale100:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:1",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:2",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:3",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:4",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:5",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:6",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:7",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.income",
+      "scope": "sale200:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.assets",
+      "scope": "sale200:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "housing.car",
+      "scope": "sale200:8",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.acquisition",
+      "scope": "standard:le600m",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.acquisition",
+      "scope": "standard:gt900m",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.acquisition",
+      "scope": "standard:lower_price",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.acquisition",
+      "scope": "standard:upper_price",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "presale:lt1y",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "presale:ge1y",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "member:lt1y",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "member:1to2y",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "house:lt1y",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "house:1to2y",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.holding",
+      "scope": "single_house:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.holding",
+      "scope": "other_individual:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:1:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:1:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:1:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:2:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:2:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:2:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:3:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:3:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:3:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:4:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:4:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:4:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:5:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:5:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:5:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:6:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:6:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:6:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:7:upper",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:7:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:7:deduction",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:8:rate",
+      "effective_to": "2027-01-01"
+    },
+    {
+      "key": "tax.capital_gains",
+      "scope": "basic:8:deduction",
+      "effective_to": "2027-01-01"
+    }
+  ]
+}

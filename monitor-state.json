@@ -17,7 +17,7 @@
   "tax": {
     "url": "https://www.nts.go.kr/",
     "sha256": "f8b6cb1ba2fdfbfc87a9c1c2f6062f00bb8be6d8f866d0bb07847ba8d1cff8bf",
-    "status": "changed"
+    "status": "unchanged"
   },
   "finance": {
     "url": "https://www.fsc.go.kr/",
@@ -33,5 +33,45 @@
     "url": "https://www.wetax.go.kr/",
     "sha256": "a26a25fb84c393b0c82ab3a03493b1230cf5367983cf94ee4d88d43760f01366",
     "status": "unchanged"
+  },
+  "rule:ab0d4e5fb0636c8f": {
+    "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
+    "sha256": "0f98ddfd446b7e90c60f3843289489e93acd4f8c0c7ea188de2057df3bb5d6e7",
+    "status": "baseline"
+  },
+  "rule:11efabfa588808eb": {
+    "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
+    "sha256": "068be9fb953d2fbf14e76506861d8ea7e43238884f0119387ae28e723c9303d2",
+    "status": "baseline"
+  },
+  "rule:779d12a11fe514d8": {
+    "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
+    "sha256": "658b97396f8be3b768f6653b2468e571d632e461b88b0cc2aeb07da75e15b12f",
+    "status": "baseline"
+  },
+  "rule:8e688382fad85b2f": {
+    "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
+    "sha256": "66cfdb81846a82d7f509e1b3e86bf75ccecff54f45cfcfb2197001005e1600d3",
+    "status": "baseline"
+  },
+  "rule:9a6ca096f9e54977": {
+    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
+    "sha256": "deef05a28e75b841f9c230e1ede5ae552a5fcd1685fe9e7ac2c2f998c8044d41",
+    "status": "baseline"
+  },
+  "rule:a4c54403604da75a": {
+    "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&efYd=20260701&lsiSeq=280405",
+    "sha256": "4577037ebe497e7136df772eb3d82e4b02ddf902f4ebf593f2c8a11c320f8e51",
+    "status": "baseline"
+  },
+  "rule:e66ac481adb97d7e": {
+    "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
+    "sha256": "c132f0a5431b3838c10a67faa454a8df216048b5e40489ebcb7f3052b6c38459",
+    "status": "baseline"
+  },
+  "rule:d80a4fc7abc55122": {
+    "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2312",
+    "sha256": "bf2c68de23fd41d1dc6443b4c0308f0b3dd8c9c2ca1515d47e983c478e911696",
+    "status": "baseline"
   }
 }
