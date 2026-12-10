@@ -32,7 +32,7 @@
     "url": "https://www.nts.go.kr/",
     "fetch_url": "https://www.nts.go.kr/",
     "final_url": "https://www.nts.go.kr/",
-    "sha256": "ec260df3512e2398b6b6c04bbc98246506e159ca9aa3db86fc9169c8cd64ee6b",
+    "sha256": "3bc7f1d591c8a21988b434bfbfdeb7eba6df7ad2b3090dc520398d6eefac52f2",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -42,7 +42,7 @@
     "fetch_url": "https://www.fsc.go.kr/",
     "final_url": "https://www.fsc.go.kr/index",
     "sha256": "96f9741859d141c770d4553e62398c05d207d7d7ad0355591efbab6ed70e4ea9",
-    "status": "changed",
+    "status": "unchanged",
     "attempts": 1,
     "prior_errors": []
   },
@@ -51,7 +51,7 @@
     "fetch_url": "https://www.fsc.go.kr/",
     "final_url": "https://www.fsc.go.kr/index",
     "sha256": "96f9741859d141c770d4553e62398c05d207d7d7ad0355591efbab6ed70e4ea9",
-    "status": "changed",
+    "status": "unchanged",
     "attempts": 1,
     "prior_errors": []
   },
@@ -79,7 +79,7 @@
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
     "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
     "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
-    "sha256": "53f309880da5a55fec52effe6681bee957ccdbeac8836651ebd09415800dd0b7",
+    "sha256": "62ff5f6b09f0f9f8ac377fac59b93cd777949954264d29fe1862ac89f9c1f817",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -88,7 +88,7 @@
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
     "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
     "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
-    "sha256": "27b84b8edecfc14e9b22e51db8b9a1e5421cf26019f0b17f98ca9e7f3db34b3f",
+    "sha256": "e0a1420886ba3cc20b43eae10dec37481fd8e48ec65ead9cd46cb3f6954be357",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -97,7 +97,7 @@
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
     "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
     "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
-    "sha256": "7d97483fe2828bd9afde14c2e26628fbfab76e63477ddb8e23720e7d9192fcea",
+    "sha256": "677f883d7a9daf635d167b5cd48941d69d1ba9a8e9abb1162b02de2c54fd467f",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -106,7 +106,7 @@
     "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
     "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
     "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
-    "sha256": "1b61a5523bc397aefe4cb3d180fb1af63fd50049d147e3ba5499039310778ccc",
+    "sha256": "5cd3110d5446083c19855c7dfad27405244e884a2ecf369b9787055818cc1ce0",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -115,7 +115,7 @@
     "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
     "fetch_url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
     "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
-    "sha256": "ed8b1e9c2e5745914ccfe4e0f6449d8c3ec9a3a900be9e28bccb17fe5fc54053",
+    "sha256": "3cf55fdd2f2ecdecd4f06b8c0846a84c8006d2e740da408c3ec23a3b69b52388",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -133,10 +133,12 @@
     "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
     "fetch_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
     "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
-    "sha256": "12854e427a804298524a5bc83f57d04260cac23664175f3fa1828eff68913411",
+    "sha256": "9aa85a473e2780298848404ccaf28fc1492b0c0b8283c8042669603f42ff6aa1",
     "status": "changed",
-    "attempts": 1,
-    "prior_errors": []
+    "attempts": 2,
+    "prior_errors": [
+      "URLError: <urlopen error timed out>"
+    ]
   },
   "rule:d80a4fc7abc55122": {
     "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2312",
@@ -151,7 +153,7 @@
     "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
     "fetch_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
     "final_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
-    "sha256": "0dc4e765254913fd2f9616f7bf360951786f92723935d01c367ece345665c400",
+    "sha256": "3ec4cfac1bbfed281918514e132460ff66e300030f6b5767f48e4906157b1d33",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -160,7 +162,7 @@
     "url": "https://www.law.go.kr/법령/소득세법",
     "fetch_url": "https://www.law.go.kr/법령/소득세법",
     "final_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95",
-    "sha256": "322dd72ba272a488b51df181f471971ce440e4d57b3691f8ca3add04f4e4a256",
+    "sha256": "15e98e2b5484e840a62752bc898fed06f3575bbd83169bf47a2b8ccf859a11b4",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -169,7 +171,7 @@
     "url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
     "fetch_url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
     "final_url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
-    "sha256": "7ceae03cc6da0070fe50dc19e63035eb3f2c17ba3db93fdccaaa13051f61f187",
+    "sha256": "2b6b2e6c1131a7309c2d705d9514e7aa6f4d0e76f8f80ffd5e512b247d09b8f0",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -178,7 +180,7 @@
     "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
     "fetch_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
     "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
-    "sha256": "bb177fd1dcdd20769ed7edee4b3d09f4501c85b2c1e6d0b2f2e3f22987db757c",
+    "sha256": "e5851e30d60b51660da7db131d8968aa8e6166c721fffe67d3c3669b14fc801f",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -187,7 +189,7 @@
     "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
     "fetch_url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
     "final_url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
-    "sha256": "19a85f68f197ead8fc5e3d1a6c20076286ab9a35cc63006efc31a2536447747d",
+    "sha256": "3d77ca86b150e073e5ad5dc711eae840ec4669a979ff75eee0882bb3d2c94816",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -196,7 +198,7 @@
     "url": "https://fsc.go.kr/po010102/86606",
     "fetch_url": "https://fsc.go.kr/po010102/86606",
     "final_url": "https://fsc.go.kr/po010102/86606",
-    "sha256": "7ff6197ff58f3191cb20c4dabb4850246cb25ddd1effcfa3de7d8ca35640c0b4",
+    "sha256": "3705bf3eee5c559d15d4f696029ef15618fca47df4766c7232267a8d20d10c9a",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -214,7 +216,7 @@
     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
     "fetch_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
     "final_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
-    "sha256": "6af567baa949294c7df4e3bafce4e44fc0004cf4f96619d25efc90f4db4850c9",
+    "sha256": "8c0d0211a4ab42d58d25b933b840acfdf10eff56e48dada791dccfbee5df7f30",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
@@ -223,7 +225,7 @@
     "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
     "fetch_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
     "final_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
-    "sha256": "6af567baa949294c7df4e3bafce4e44fc0004cf4f96619d25efc90f4db4850c9",
+    "sha256": "8c0d0211a4ab42d58d25b933b840acfdf10eff56e48dada791dccfbee5df7f30",
     "status": "changed",
     "attempts": 1,
     "prior_errors": []
