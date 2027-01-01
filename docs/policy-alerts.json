@@ -1,32 +1,28 @@
 {
-  "checked_on": "2026-12-31",
+  "checked_on": "2027-01-01",
   "changed": [
-    "rule:ab0d4e5fb0636c8f",
-    "rule:11efabfa588808eb",
-    "rule:779d12a11fe514d8",
-    "rule:8e688382fad85b2f"
-  ],
-  "errors": [
-    "housing",
-    "law",
     "tax",
     "finance",
     "research:495444db30193822",
-    "land",
-    "localtax",
+    "rule:ab0d4e5fb0636c8f",
+    "rule:11efabfa588808eb",
+    "rule:779d12a11fe514d8",
+    "rule:8e688382fad85b2f",
     "rule:9a6ca096f9e54977",
     "rule:a4c54403604da75a",
     "rule:e66ac481adb97d7e",
-    "rule:d80a4fc7abc55122",
     "research:45215c55f6f182af",
     "research:d526b4217d73f775",
     "research:03307c1dfb8db72f",
     "research:73da7cda286b234d",
     "research:5512e82071a903fa",
     "research:e533008d412047cc",
-    "research:8b756572ebfa8ea0",
     "research:60984d83e8057437",
     "research:caa26ab96c9f17e1"
+  ],
+  "errors": [
+    "housing",
+    "land"
   ],
   "expiring": [
     {
@@ -1193,66 +1189,48 @@
       "fetch_url": "https://www.law.go.kr/",
       "final_url": "https://www.law.go.kr/",
       "sha256": "3faf51167bd3f95d18c86d05b2610159faac03ab5e398502621f1b03a34bfd8b",
-      "status": "error",
-      "attempts": 3,
+      "status": "unchanged",
+      "attempts": 2,
       "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+        "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+      ]
     },
     "tax": {
       "url": "https://www.nts.go.kr/",
       "fetch_url": "https://www.nts.go.kr/",
       "final_url": "https://www.nts.go.kr/",
-      "sha256": "43c7f3bb006eb8d5ef53abc60d9ecc00fabe1e8e93db9e5e79d4d8c7acbfb303",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "3174c826cdb3975c86af3f13ee88309f317522022c459f6fb1a0c3f9d5d12f95",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "finance": {
       "url": "https://www.fsc.go.kr/",
       "fetch_url": "https://www.fsc.go.kr/",
       "final_url": "https://www.fsc.go.kr/index",
-      "sha256": "4a802ad0972846b93c7024ddcd908087d353d6542c0b6f030cff17b88117f831",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "1e5499a62a6985fe1e8d1c939ed897c65b25003ffcf80d6b62f7b05995178e3f",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:495444db30193822": {
       "url": "https://www.fsc.go.kr/",
       "fetch_url": "https://www.fsc.go.kr/",
       "final_url": "https://www.fsc.go.kr/index",
-      "sha256": "4a802ad0972846b93c7024ddcd908087d353d6542c0b6f030cff17b88117f831",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "1e5499a62a6985fe1e8d1c939ed897c65b25003ffcf80d6b62f7b05995178e3f",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "land": {
       "url": "https://www.molit.go.kr/",
       "status": "error",
-      "error": "URLError: <urlopen error timed out>",
+      "error": "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
       "attempts": 3,
       "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
+        "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
+        "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect",
+        "HTTPError: HTTP Error 307: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nTemporary Redirect"
       ]
     },
     "localtax": {
@@ -1260,20 +1238,15 @@
       "fetch_url": "https://www.wetax.go.kr/",
       "final_url": "https://www.wetax.go.kr/",
       "sha256": "3359eacd73a6f22c5bf2e0c5d77255727b88fa2a10a70ba63f5785d7e0c6dc46",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "status": "unchanged",
+      "attempts": 1,
+      "prior_errors": []
     },
     "rule:ab0d4e5fb0636c8f": {
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
       "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1023&mi=1144",
-      "sha256": "26693e06bea2f9411bce644c7b754e52ec71f45ca9385bfd0f082cb3324dedac",
+      "sha256": "bb2cb540e8abe6c0f1aa14a889873aae526c632acc03ce3ce1281cb1d665c6cb",
       "status": "changed",
       "attempts": 1,
       "prior_errors": []
@@ -1282,7 +1255,7 @@
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
       "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201391&mi=1201663",
-      "sha256": "f55c3da35c6ee9ccac809c5fd83ed58b7d1137a16163079f1139dfdedadaaef3",
+      "sha256": "bc821108c54699dd797bacc59113af86b539cf0885ce2dfb31ac8d69bea81ddb",
       "status": "changed",
       "attempts": 1,
       "prior_errors": []
@@ -1291,7 +1264,7 @@
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
       "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1201333&mi=1201583",
-      "sha256": "82f0a30bfa8c1430a4ef7a0210e08b86d181fcf3504c112cb6c4ff8e7801abd3",
+      "sha256": "327495c0e0775dd40d294807d12da464a209325e948d0a063a5a1734fc44ad81",
       "status": "changed",
       "attempts": 1,
       "prior_errors": []
@@ -1300,7 +1273,7 @@
       "url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
       "fetch_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
       "final_url": "https://apply.lh.or.kr/lhapply/cm/cntnts/cntntsView.do?cntntsId=1050&mi=1180",
-      "sha256": "950fb1f1e357122a4f13bd6e4c0cf6690ba1509a83b56286854ecd100fb8e062",
+      "sha256": "a0cd6e87aa4bf93638618f76fbca385dc5e3c4e7fbdc02add7ef314e9df4fd9e",
       "status": "changed",
       "attempts": 1,
       "prior_errors": []
@@ -1309,183 +1282,118 @@
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
       "fetch_url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
       "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1029489085",
-      "sha256": "0b4b120e6d25612f8140a9a217d1d26624051ed57fd85e55396ca2479d176d20",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "c1efcb92f08d454212097cac06dc89781f04d8514b6562fbadb078de48352753",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "rule:a4c54403604da75a": {
       "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&efYd=20260701&lsiSeq=280405",
       "fetch_url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&efYd=20260701&lsiSeq=280405",
       "final_url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&efYd=20260701&lsiSeq=280405",
-      "sha256": "6c8683a69ce0a4b0229465e95c2eab05733f6c3c72556d70be5e1ef571ba8705",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "55752adf1875b520ffec7a7b88a4d45321277203b0744eb113f289556c9a610c",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "rule:e66ac481adb97d7e": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
       "fetch_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
       "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033146527",
-      "sha256": "a5226b3667a96ba33860a364108048f5e30a1b044d9a5bdf4d37990282ef8097",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "78ef4bb496cd2e8e6fb8ce08e539fdb48eba2073352d93dc62b5bbed3792d61c",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "rule:d80a4fc7abc55122": {
       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2312",
       "fetch_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2312",
       "final_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7711&mi=2312",
       "sha256": "5f97256e218babdaf70905e1a33182a227c9164362f31600995132ddf66eafa3",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "status": "unchanged",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:45215c55f6f182af": {
       "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
       "fetch_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
       "final_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026644723",
-      "sha256": "b3a67114fc57d212b6b2c811785e1fe4b688a9f77944518daca1faadcea962f2",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "44cc1fc9e83c9e4464fbab80a4fca98403d939fc0b0e9562495c8d82e8466298",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:d526b4217d73f775": {
       "url": "https://www.law.go.kr/법령/소득세법",
       "fetch_url": "https://www.law.go.kr/법령/소득세법",
       "final_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95",
-      "sha256": "7b97fbf1d1580e3821768be3b2bee5794b4cf65b136d92a52a87e56cfbb55abb",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "b2d5f4d50f7d3c7d6bc6d0a60782802d0352efc14118733b3fb2cebce704e1d6",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:03307c1dfb8db72f": {
       "url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
       "fetch_url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
       "final_url": "https://www.law.go.kr/precInfoP.do?precSeq=622639",
-      "sha256": "116922b9d8a56820cfbb50e03230dc86687de899ecd85e979e774f43513e8d78",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "7bebe37e95d4e1b7f1893749e1d6bb11f0c0c0cda43fd11f39619e0d872d3e80",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:73da7cda286b234d": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
       "fetch_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
       "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033245891",
-      "sha256": "07e6b23c1176947026322e67783ae22670ffa541c54f80a804cc6d4e2be0abdd",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "3bc469a3c555faeb8f933dbb4dff2c97529e0f2c2ba273128ad969a2a64a303a",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:5512e82071a903fa": {
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
       "fetch_url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
       "final_url": "https://www.law.go.kr/LSW/lsInfoP.do?efYd=20261001&lsiSeq=290557",
-      "sha256": "7455f8c0813ce58e1e68d45cd61c00941a73d460328721665550db40f7ba952f",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "0a8f9d59e83cdb0da8c08c3b529f00bda54e7be2f9447832b1482670f6c47f20",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:e533008d412047cc": {
       "url": "https://fsc.go.kr/po010102/86606",
       "fetch_url": "https://fsc.go.kr/po010102/86606",
       "final_url": "https://fsc.go.kr/po010102/86606",
-      "sha256": "2fd9e26f2f9610d362d082fd5ddbbf6e4e6df244f96d1353345d6f9ff745d0b6",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "8cdd3eb35349ac9399da36cfcb9c012fdb1301c1d3c6f4a6a5d189888a1581be",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:8b756572ebfa8ea0": {
       "url": "https://better.fsc.go.kr/fsc_new/status/adminMap/PrvntcDetail.do?muNo=144&postNo=5349&stNo=11",
       "fetch_url": "https://better.fsc.go.kr/fsc_new/status/adminMap/PrvntcDetail.do?muNo=144&postNo=5349&stNo=11",
       "final_url": "https://better.fsc.go.kr/fsc_new/status/adminMap/PrvntcDetail.do?muNo=144&postNo=5349&stNo=11",
       "sha256": "c6c93ad9231cafb6b46041909b2bd6d38adf05a022707b7e4b742764273f9f24",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "status": "unchanged",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:60984d83e8057437": {
       "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085&pWise=sub&pWiseSub=R2",
       "fetch_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
       "final_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
-      "sha256": "cb8267d78a453aa8535cea6406fcd9bcaedd532075550dc83a136719b1e76f8f",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "14283661c82bb4a14bf1ab60e0a0bcf05f5627003be1f24292b31992ed39a9bf",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     },
     "research:caa26ab96c9f17e1": {
       "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
       "fetch_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
       "final_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148970085",
-      "sha256": "cb8267d78a453aa8535cea6406fcd9bcaedd532075550dc83a136719b1e76f8f",
-      "status": "error",
-      "attempts": 3,
-      "prior_errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ],
-      "error": "URLError: <urlopen error timed out>"
+      "sha256": "14283661c82bb4a14bf1ab60e0a0bcf05f5627003be1f24292b31992ed39a9bf",
+      "status": "changed",
+      "attempts": 1,
+      "prior_errors": []
     }
   }
 }
